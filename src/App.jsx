@@ -1,16 +1,22 @@
 // import { useState } from 'react'
-import Navigation from './components/Navigation/Navigation.jsx';
-import './App.css'
+import Navigation from "./components/Navigation/Navigation.jsx";
+import Logo from "./components/Logo/Logo.jsx";
+import ImageLinkForm from "./components/ImageLinkForm/ImageLinkForm.jsx";
+import Rank from "./components/Rank/Rank.jsx";
+import "./App.css";
+import ParticlesBg from "particles-bg";
 
 function App() {
   return (
     <>
       <Navigation />
-      {/* <Logo />
+      <Logo />
+      <Rank/>
       <ImageLinkForm />
-      <FaceRecognition/> */}
+      {/*<FaceRecognition/> */}
+      <ParticlesBg type="circle" bg={ true } />
     </>
-  )
+  );
 }
 
-export default App
+export default App;
